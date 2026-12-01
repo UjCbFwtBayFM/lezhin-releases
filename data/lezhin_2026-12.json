@@ -195,7 +195,7 @@
         "length": null,
         "releaseType": "new",
         "releaseDate": "2026-12-26",
-        "cover": "assets/covers/595582.jpeg",
+        "cover": "assets/covers/595582.webp",
         "exclusive": true,
         "global": true,
         "creator": [
@@ -209,7 +209,7 @@
         "length": 7,
         "releaseType": "new",
         "releaseDate": "2026-12-26",
-        "cover": "assets/covers/604393.jpeg",
+        "cover": "assets/covers/604393.webp",
         "exclusive": true,
         "global": false,
         "creator": [
@@ -223,7 +223,7 @@
         "length": 9,
         "releaseType": "new",
         "releaseDate": "2026-12-26",
-        "cover": "assets/covers/604392.jpeg",
+        "cover": "assets/covers/604392.webp",
         "exclusive": true,
         "global": false,
         "creator": [
@@ -237,7 +237,7 @@
         "length": 7,
         "releaseType": "new",
         "releaseDate": "2026-12-26",
-        "cover": "assets/covers/604395.jpeg",
+        "cover": "assets/covers/604395.webp",
         "exclusive": true,
         "global": false,
         "creator": [
@@ -307,7 +307,7 @@
         "length": 7,
         "releaseType": "new",
         "releaseDate": "2026-12-26",
-        "cover": "assets/covers/604400.jpeg",
+        "cover": "assets/covers/604400.webp",
         "exclusive": true,
         "global": false,
         "creator": [
@@ -394,7 +394,7 @@
         "length": 28,
         "releaseType": "new",
         "releaseDate": "2026-12-30",
-        "cover": "assets/covers/355293.jpeg",
+        "cover": "assets/covers/355293.webp",
         "exclusive": true,
         "global": false,
         "creator": [
