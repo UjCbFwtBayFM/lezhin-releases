@@ -52,7 +52,7 @@ async function initApp() {
   await loadSvgSprite('../assets/symbols.svg');
 
   // Fetch external JSON data
-  const cardsData = await fetchCardsData('./data/lezhin_2026-11.json');
+  const cardsData = await fetchCardsData('./data/lezhin_2026-12.json');
   const sortedCards = sortCards(cardsData, 'releaseDate', 'asc');
   // Render cards
   renderCards(sortedCards);

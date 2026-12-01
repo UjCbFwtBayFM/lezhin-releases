@@ -1,0 +1,769 @@
+[
+    {
+        "id": "589924",
+        "title": "No Choice Left",
+        "releaseStatus": "releasing",
+        "length": 26,
+        "releaseType": "new",
+        "releaseDate": "2026-12-02",
+        "cover": "assets/covers/589924.jpeg",
+        "exclusive": true,
+        "global": false,
+        "author": [
+            "Geumjadu",
+            "Gyul Go"
+        ],
+        "artist": [
+            "Achim"
+        ]
+    },
+    {
+        "id": "598795",
+        "title": "Private School Beasts",
+        "releaseStatus": "releasing",
+        "length": 16,
+        "releaseType": "new",
+        "releaseDate": "2026-12-03",
+        "cover": "assets/covers/598795.jpeg",
+        "exclusive": true,
+        "global": false,
+        "author": [
+            "Momiji Kouduki",
+            "Taerin"
+        ],
+        "artist": [
+            "Chibap"
+        ]
+    },
+    {
+        "id": "596867",
+        "title": "Blossoms of snow and plum",
+        "releaseStatus": "releasing",
+        "length": 22,
+        "releaseType": "new",
+        "releaseDate": "2026-12-05",
+        "cover": "assets/covers/596867.jpeg",
+        "exclusive": true,
+        "global": false,
+        "creator": [
+            "Budan"
+        ]
+    },
+    {
+        "id": "586136",
+        "title": "From stardom to sex toy",
+        "releaseStatus": "completed",
+        "length": 20,
+        "releaseType": "new",
+        "releaseDate": "2026-12-13",
+        "cover": "assets/covers/586136.jpeg",
+        "exclusive": true,
+        "global": false,
+        "author": [
+            "Gamgamnyusosik"
+        ],
+        "artist": [
+            "4E"
+        ]
+    },
+    {
+        "id": "611427",
+        "title": "Mister's Plaything",
+        "releaseStatus": "completed",
+        "length": 6,
+        "releaseType": "new",
+        "releaseDate": "2026-12-14",
+        "cover": "assets/covers/611427.jpeg",
+        "exclusive": true,
+        "global": false,
+        "author": [
+            "dduk-ph.D",
+            "Rakkyoboy"
+        ],
+        "artist": [
+            "Norunja Geongmulju"
+        ]
+    },
+    {
+        "id": "31021",
+        "title": "Too Hot to Stay Cool",
+        "releaseStatus": "completed",
+        "length": 3,
+        "releaseType": "new",
+        "releaseDate": "2026-12-17",
+        "cover": "assets/covers/31021.jpeg",
+        "exclusive": true,
+        "global": false,
+        "creator": [
+            "Soorak"
+        ]
+    },
+    {
+        "id": "599338",
+        "title": "BLUE PARADOX",
+        "releaseStatus": "releasing",
+        "length": 17,
+        "releaseType": "new",
+        "releaseDate": "2026-12-18",
+        "cover": "assets/covers/599338.png",
+        "exclusive": true,
+        "global": false,
+        "creator": [
+            "Chwadol"
+        ]
+    },
+    {
+        "id": "599615",
+        "title": "The Shaman's Bargain",
+        "releaseStatus": "releasing",
+        "length": 17,
+        "releaseType": "new",
+        "releaseDate": "2026-12-19",
+        "cover": "assets/covers/599615.jpeg",
+        "exclusive": true,
+        "global": false,
+        "author": [
+            "Milmil"
+        ],
+        "artist": [
+            "Woowoo"
+        ]
+    },
+    {
+        "id":null,
+        "title":"Body of Water",
+        "releaseStatus":"upcoming",
+        "length":0,
+        "releaseType":"new",
+        "releaseDate":"2026-12-22",
+        "cover":"assets/covers/temp_01.webp",
+        "exclusive": true,
+        "global":true,
+        "creator": [
+            "CTK"
+        ]
+    },
+    {
+        "id": "514158",
+        "title": "Hard To Swallow",
+        "releaseStatus": "completed",
+        "length": 6,
+        "releaseType": "new",
+        "releaseDate": "2026-12-13",
+        "cover": "assets/covers/514158.png",
+        "exclusive": true,
+        "global": false,
+        "creator": [
+            "Hogi"
+        ]
+    },
+    {
+        "id": "600068",
+        "title": "My Only Guide",
+        "releaseStatus": "releasing",
+        "length": 9,
+        "releaseType": "new",
+        "releaseDate": "2026-12-24",
+        "cover": "assets/covers/600068.png",
+        "exclusive": true,
+        "global": false,
+        "creator": [
+            "Hogol"
+        ]
+    },
+    {
+        "id": "567079",
+        "title": "The Fledging",
+        "releaseStatus": "completed",
+        "length": 9,
+        "releaseType": "new",
+        "releaseDate": "2026-12-25",
+        "cover": "assets/covers/567079.jpeg",
+        "exclusive": true,
+        "global": false,
+        "author": [
+            "Bapsot"
+        ],
+        "artist": [
+            "Jjajan"
+        ]
+    },
+    {
+        "id": "595582",
+        "title": "Procession of Dawn",
+        "releaseStatus": "upcoming",
+        "length": null,
+        "releaseType": "new",
+        "releaseDate": "2026-12-26",
+        "cover": "assets/covers/595582.jpeg",
+        "exclusive": true,
+        "global": true,
+        "creator": [
+            "Tirano Kim"
+        ]
+    },
+    {
+        "id": "604393",
+        "title": "Pas de Deux",
+        "releaseStatus": "completed",
+        "length": 7,
+        "releaseType": "new",
+        "releaseDate": "2026-12-26",
+        "cover": "assets/covers/604393.jpeg",
+        "exclusive": true,
+        "global": false,
+        "creator": [
+            "Cabbage Juice"
+        ]
+    },
+    {
+        "id": "604392",
+        "title": "PPP",
+        "releaseStatus": "completed",
+        "length": 9,
+        "releaseType": "new",
+        "releaseDate": "2026-12-26",
+        "cover": "assets/covers/604392.jpeg",
+        "exclusive": true,
+        "global": false,
+        "creator": [
+            "BKDM"
+        ]
+    },
+    {
+        "id": "604395",
+        "title": "The Abyss Beneath Dreams",
+        "releaseStatus": "completed",
+        "length": 7,
+        "releaseType": "new",
+        "releaseDate": "2026-12-26",
+        "cover": "assets/covers/604395.jpeg",
+        "exclusive": true,
+        "global": false,
+        "creator": [
+            "Cho Sangduck"
+        ]
+    },
+    {
+        "id": "604420",
+        "title": "House of three",
+        "releaseStatus": "completed",
+        "length": 8,
+        "releaseType": "new",
+        "releaseDate": "2026-12-26",
+        "cover": "assets/covers/604420.jpeg",
+        "exclusive": true,
+        "global": false,
+        "creator": [
+            "HIPS"
+        ]
+    },
+    {
+        "id": "604394",
+        "title": "Bound by Blood",
+        "releaseStatus": "completed",
+        "length": 7,
+        "releaseType": "new",
+        "releaseDate": "2026-12-26",
+        "cover": "assets/covers/604394.jpeg",
+        "exclusive": true,
+        "global": false,
+        "creator": [
+            "Face Park"
+        ]
+    },
+    {
+        "id": "604398",
+        "title": "My Only Sex Partner",
+        "releaseStatus": "completed",
+        "length": 6,
+        "releaseType": "new",
+        "releaseDate": "2026-12-26",
+        "cover": "assets/covers/604398.jpeg",
+        "exclusive": true,
+        "global": false,
+        "creator": [
+            "Mallangcom"
+        ]
+    },
+    {
+        "id": "604401",
+        "title": "Strangers by Blood",
+        "releaseStatus": "completed",
+        "length": 6,
+        "releaseType": "new",
+        "releaseDate": "2026-12-26",
+        "cover": "assets/covers/604401.jpeg",
+        "exclusive": true,
+        "global": false,
+        "creator": [
+            "Kkonyang"
+        ]
+    },
+    {
+        "id": "604400",
+        "title": "Roadkill",
+        "releaseStatus": "completed",
+        "length": 7,
+        "releaseType": "new",
+        "releaseDate": "2026-12-26",
+        "cover": "assets/covers/604400.jpeg",
+        "exclusive": true,
+        "global": false,
+        "creator": [
+            "UHM Seongbin"
+        ]
+    },
+    {
+        "id": "598709",
+        "title": "Black Cherry Picker",
+        "releaseStatus": "releasing",
+        "length": 17,
+        "releaseType": "new",
+        "releaseDate": "2026-12-27",
+        "cover": "assets/covers/598709.png",
+        "exclusive": true,
+        "global": false,
+        "creator": [
+            "Myeonginamul"
+        ]
+    },
+    {
+        "id": "611451",
+        "title": "The Legend of Uturi",
+        "releaseStatus": "completed",
+        "length": 6,
+        "releaseType": "new",
+        "releaseDate": "2026-12-27",
+        "cover": "assets/covers/611451.jpeg",
+        "exclusive": true,
+        "global": false,
+        "creator": [
+            "N.BOB"
+        ]
+    },
+    {
+        "id": "611461",
+        "title": "The Immortal and the Woodcutter",
+        "releaseStatus": "completed",
+        "length": 5,
+        "releaseType": "new",
+        "releaseDate": "2026-12-27",
+        "cover": "assets/covers/611461.jpeg",
+        "exclusive": true,
+        "global": false,
+        "creator": [
+            "CHU"
+        ]
+    },
+    {
+        "id": "611450",
+        "title": "Promise Beyond the River",
+        "releaseStatus": "completed",
+        "length": 6,
+        "releaseType": "new",
+        "releaseDate": "2026-12-27",
+        "cover": "assets/covers/611450.jpeg",
+        "exclusive": true,
+        "global": false,
+        "creator": [
+            "Yunkki"
+        ]
+    },
+    {
+        "id": "598712",
+        "title": "World's Worst Proposal",
+        "releaseStatus": "completed",
+        "length": 5,
+        "releaseType": "new",
+        "releaseDate": "2026-12-28",
+        "cover": "assets/covers/598712.png",
+        "exclusive": true,
+        "global": false,
+        "author": [
+            "Jegyeon"
+        ],
+        "artist": [
+            "Meommeo"
+        ]
+    },
+    {
+        "id": "355293",
+        "title": "Breaking the Circle",
+        "releaseStatus": "releasing",
+        "length": 28,
+        "releaseType": "new",
+        "releaseDate": "2026-12-30",
+        "cover": "assets/covers/355293.jpeg",
+        "exclusive": true,
+        "global": false,
+        "creator": [
+            "Dakkat"
+        ]
+    },
+    {
+        "id": "596430",
+        "title": "As Dream Lovers",
+        "releaseStatus": "releasing",
+        "length": 25,
+        "releaseType": "new",
+        "releaseDate": "2026-12-03",
+        "cover": "assets/covers/596430.jpeg",
+        "exclusive": false,
+        "global": false,
+        "creator": [
+            "Charyeok"
+        ]
+    },
+    {
+        "id": "334889",
+        "title": "A Beast with an Ass Fetish is Hooked to a Clumsy Pervert!",
+        "type":"manga",
+        "releaseStatus": "completed",
+        "length": 1,
+        "unit":"volume",
+        "releaseType": "new",
+        "releaseDate": "2026-12-06",
+        "cover": "assets/covers/334889.png",
+        "exclusive": false,
+        "global": false,
+        "creator": [
+            "Wooyon"
+        ]
+    },
+    {
+        "id": "334920",
+        "title": "300th Confession of Love ~A Childhood Friend's Intense Crush~",
+        "type":"manga",
+        "releaseStatus": "completed",
+        "length": 1,
+        "unit":"volume",
+        "releaseType": "new",
+        "releaseDate": "2026-12-06",
+        "cover": "assets/covers/334920.jpeg",
+        "exclusive": false,
+        "global": false,
+        "creator": [
+            "Mei Ogaeri"
+        ]
+    },
+    {
+        "id": "125542",
+        "title": "I Can't Run Away From My Brother-In-Law! I Just Lost My Virginity",
+        "type":"manga",
+        "releaseStatus": "completed",
+        "length": 2,
+        "unit":"volume",
+        "releaseType": "new",
+        "releaseDate": "2026-12-07",
+        "cover": "assets/covers/125542.png",
+        "exclusive": false,
+        "global": false,
+        "creator": [
+            "Mima"
+        ]
+    },
+    {
+        "id": "334883",
+        "title": "A Distorted Love for the Pathetic Omega",
+        "type":"manga",
+        "releaseStatus": "completed",
+        "length": 1,
+        "unit":"volume",
+        "releaseType": "new",
+        "releaseDate": "2026-12-09",
+        "cover": "assets/covers/334883.png",
+        "exclusive": false,
+        "global": false,
+        "creator": [
+            "Kakinotane"
+        ]
+    },
+    {
+        "id": "334859",
+        "title": "This Housekeeper is a Wolf in Disguise! -A Manga Artist's First Experience-",
+        "type":"manga",
+        "releaseStatus": "completed",
+        "length": 1,
+        "unit":"volume",
+        "releaseType": "new",
+        "releaseDate": "2026-12-10",
+        "cover": "assets/covers/334859.png",
+        "exclusive": false,
+        "global": false,
+        "creator": [
+            "Bandou"
+        ]
+    },
+    {
+        "id": "69347",
+        "title": "Your Virginity Is Mine: My Childhood Friend Is Bullying Me Sexually",
+        "type":"manga",
+        "releaseStatus": "completed",
+        "length": 1,
+        "unit":"volume",
+        "releaseType": "new",
+        "releaseDate": "2026-12-10",
+        "cover": "assets/covers/69347.jpeg",
+        "exclusive": false,
+        "global": false,
+        "creator": [
+            "Hamachi"
+        ]
+    },
+{
+        "id": "98712",
+        "title": "Window to Window",
+        "releaseStatus": "completed",
+        "length": 51,
+        "releaseType": "sidestory",
+        "releaseDate": "2026-12-02",
+        "cover": "assets/covers/98712.jpeg",
+        "exclusive": true,
+        "global": false,
+        "creator": [
+            "Lee Aru"
+        ]
+    },
+    {
+        "id": "523758",
+        "title": "Boredom Advisory",
+        "releaseStatus": "completed",
+        "length": 42,
+        "releaseType": "sidestory",
+        "releaseDate": "2026-12-02",
+        "cover": "assets/covers/523758.jpeg",
+        "exclusive": true,
+        "global": false,
+        "author": [
+            "31K",
+            "Ppyojokgasi"
+        ],
+        "artist": [
+            "Soi"
+        ]
+    },
+    {
+        "id": "521921",
+        "title": "Insatiable Slave",
+        "releaseStatus": "releasing",
+        "length": 50,
+        "releaseType": "sidestory",
+        "releaseDate": "2026-12-02",
+        "cover": "assets/covers/521921.png",
+        "exclusive": true,
+        "global": false,
+        "author": [
+            "89",
+            "Wolgan Popochin"
+        ],
+        "artist": [
+            "Migo"
+        ]
+    },
+    {
+        "id": "7821",
+        "title": "Two Tigers, Too Close",
+        "releaseStatus": "releasing",
+        "length": 30,
+        "releaseType": "comeback",
+        "releaseDate": "2026-12-05",
+        "cover": "assets/covers/7821.png",
+        "exclusive": true,
+        "global": false,
+        "creator": [
+            "Bamsik"
+        ]
+    },
+    {
+        "id": "62566",
+        "title": "My Personal Caddie",
+        "releaseStatus": "completed",
+        "length": 80,
+        "releaseType": "sidestory",
+        "releaseDate": "2026-12-08",
+        "cover": "assets/covers/62566.jpeg",
+        "exclusive": true,
+        "global": false,
+        "author": [
+            "Pesikei",
+            "Yeon-Hui U"
+        ],
+        "artist": [
+            "Hardcore"
+        ]
+    },
+    {
+        "id": "87149",
+        "title": "A Lovely Meal",
+        "releaseStatus": "releasing",
+        "length": 33,
+        "releaseType": "comeback",
+        "releaseDate": "2026-12-11",
+        "cover": "assets/covers/87149.jpeg",
+        "exclusive": true,
+        "global": false,
+        "creator": [
+            "Suma"
+        ]
+    },
+    {
+        "id": "3466",
+        "title": "Lucky Dice",
+        "releaseStatus": "releasing",
+        "length": 55,
+        "releaseType": "comeback",
+        "releaseDate": "2026-12-11",
+        "cover": "assets/covers/3466.png",
+        "exclusive": true,
+        "global": false,
+        "author": [
+            "Bbibbi",
+            "Si-Wan Yeon"
+        ],
+        "artist": [
+            "Su-Hyeon"
+        ]
+    },
+    {
+        "id": "565597",
+        "title": "My Ex-Boo",
+        "releaseStatus": "releasing",
+        "length": 28,
+        "releaseType": "comeback",
+        "releaseDate": "2026-12-11",
+        "cover": "assets/covers/565597.webp",
+        "exclusive": true,
+        "global": false,
+        "creator": [
+            "San3"
+        ]
+    },
+    {
+        "id": "200539",
+        "title": "Mr.A's Farm",
+        "releaseStatus": "hiatus",
+        "length": 26,
+        "releaseType": "comeback",
+        "releaseDate": "2026-12-15",
+        "cover": "assets/covers/200539.webp",
+        "exclusive": true,
+        "global": true,
+        "creator": [
+            "Nachio Sonyeon"
+        ]
+    },
+    {
+        "id": "87259",
+        "title": "An Unsettling Scent",
+        "releaseStatus": "releasing",
+        "length": 64,
+        "releaseType": "sidestory",
+        "releaseDate": "2026-12-21",
+        "cover": "assets/covers/87259.png",
+        "exclusive": true,
+        "global": false,
+        "creator": [
+            "Seuseu"
+        ]
+    },
+    {
+        "id": "523399",
+        "title": "The Playroom",
+        "releaseStatus": "releasing",
+        "length": 25,
+        "releaseType": "comeback",
+        "releaseDate": "2026-12-21",
+        "cover": "assets/covers/523399.png",
+        "exclusive": true,
+        "global": false,
+        "creator": [
+            "dodGe"
+        ]
+    },
+    {
+        "id": "568050",
+        "title": "The Ghost of You",
+        "releaseStatus": "releasing",
+        "length": 20,
+        "releaseType": "comeback",
+        "releaseDate": "2026-12-21",
+        "cover": "assets/covers/568050.jpeg",
+        "exclusive": true,
+        "global": false,
+        "creator": [
+            "Penguin"
+        ]
+    },
+    {
+        "id": "91083",
+        "title": "Jinx",
+        "releaseStatus": "hiatus",
+        "length": 104,
+        "releaseType": "sidestory",
+        "releaseDate": "2026-12-23",
+        "cover": "assets/covers/91083.webp",
+        "exclusive": true,
+        "global": true,
+        "creator": [
+            "Mingwa"
+        ]
+    },
+    {
+        "id": "352730",
+        "title": "Master-Peace",
+        "releaseStatus": "releasing",
+        "length": 27,
+        "releaseType": "comeback",
+        "releaseDate": "2026-12-23",
+        "cover": "assets/covers/352730.jpeg",
+        "exclusive": true,
+        "global": false,
+        "creator": [
+            "Jumal"
+        ]
+    },
+    {
+        "id": "579688",
+        "title": "Guiding Me Mad",
+        "releaseStatus": "releasing",
+        "length": 22,
+        "releaseType": "comeback",
+        "releaseDate": "2026-12-28",
+        "cover": "assets/covers/579688.webp",
+        "exclusive": true,
+        "global": false,
+        "creator": [
+            "Yeomra"
+        ]
+    },
+    {
+        "id": "186234",
+        "title": "My Final Winter",
+        "releaseStatus": "releasing",
+        "length": 26,
+        "releaseType": "comeback",
+        "releaseDate": "2026-12-28",
+        "cover": "assets/covers/186234.png",
+        "exclusive": true,
+        "global": false,
+        "creator": [
+            "Yeoro"
+        ]
+    },
+    {
+        "id": "189430",
+        "title": "Transmigrated as an Omega Who Snags His Alpha",
+        "releaseStatus": "releasing",
+        "length": 69,
+        "type":"manhua",
+        "releaseType": "new",
+        "releaseDate": "2026-12-29",
+        "cover": "assets/covers/189430.jpeg",
+        "exclusive": false,
+        "global": false,
+        "creator": [
+            "Xiao Bai Sha"
+        ]
+    }
+]
