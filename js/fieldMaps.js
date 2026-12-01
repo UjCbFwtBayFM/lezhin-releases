@@ -22,12 +22,19 @@ const releasetypeMap = {
   "default": {text:"404"}
 }
 
+const typeMap = {
+  "manga": { text: "Manga"},
+  "manhwa": { text: "Manhwa"},
+  "manhua": {text: "Manhua"},
+  "default": {text: "Unknown"}
+}
+
 // =====
 // Layout Placement
 // =====
 export const barLayout = {
   topBar: ["releaseDate", "releaseType", "exclusive"],
-  bottomBar: ["releaseStatus", "length", "global"]
+  bottomBar: ["type","releaseStatus", "length", "global"]
 };
 
 export const fieldMaps = {
@@ -48,7 +55,8 @@ export const fieldMaps = {
     },
     defaultIcon: "#i-table-of-contents"
   },
-  releaseType: releasetypeMap
+  releaseType: releasetypeMap,
+  type: typeMap
 };
 
 export const SUBTITLE_PROPERTIES = [
